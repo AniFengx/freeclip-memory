@@ -1,0 +1,45 @@
+# Local planning and configuration
+/AGENTS.md
+/docs/
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+local.properties
+/build-profile.json5
+
+# Credentials and debug signing
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.p7b
+*.cer
+*.pem
+*.key
+
+# Local tool state and build output
+.idea/
+.hvigor/
+oh_modules/
+node_modules/
+build/
+*.hap
+*.hsp
+*.app
+
+# Recordings, diagnostics and personal data
+/data/
+/recordings/
+/artifacts/
+*.wav
+*.pcm
+*.m4a
+*.aac
+*.mp3
+*.flac
+*.opus
+*.log
+*.sqlite*
